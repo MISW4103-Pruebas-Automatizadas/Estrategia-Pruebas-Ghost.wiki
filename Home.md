@@ -20,7 +20,7 @@ Las pruebas de este proyecto fueron ejecutadas en consola utilizando el modo hea
 |14| Cambio Password|Contraseña antigua equivocada | | [video](https://drive.google.com/file/d/1YizykrZNTbVVBR5JKFtgEXBSCuZZh0_j/view?usp=drive_link)|
 |15| Cambio Password| Contraseñas nuevas no coinciden | | [video](https://drive.google.com/file/d/10epXjNiscBMzAGynm-TFH1s9t_VgNxr0/view?usp=drive_link)|
 |16| Cambio Password| Cambio Exitoso | | [video](https://drive.google.com/file/d/1MpzJpWM4D3D9GthszWbJuT6Q3VEJ0fqy/view?usp=drive_link)|
-|17| Cambio Titulo y Descripción| ... | | [video](https://drive.google.com/file/d/1GW367njB04ySB9v_E73AWPI-Gt1qJn-8/view?usp=drive_link)|
+|17| Cambio Titulo y Descripción| Cambio Exitoso | | [video](https://drive.google.com/file/d/1GW367njB04ySB9v_E73AWPI-Gt1qJn-8/view?usp=drive_link)|
 |18| Cambio Privacidad| Cambio Exitoso | | [video](https://drive.google.com/file/d/1AMo6W7qUxdLQypC0QD6cx4ZYktgJ1Hx9/view?usp=drive_link)|
 |19| Cambio Privacidad| Contraseña equivocada| | [video](https://drive.google.com/file/d/1B1cFl6TcoY0GMq-d-EPjN8NHp_JLzloo/view?usp=drive_link)|
 |20| Cambio Metadata|  Cambio Exitoso | | [video](https://drive.google.com/file/d/1O2nVf1v7YGLrSqIuqOq5bZguuGcBu-A-/view?usp=drive_link)|
