@@ -1,4 +1,6 @@
-## Historias de usuario
+## Escenarios de Prueba
+
+Las pruebas de este proyecto fueron ejecutadas en consola utilizando el modo headless de Cypress. Este enfoque permite realizar pruebas de manera eficiente y automatizada sin la necesidad de una interfaz gráfica, lo cual optimiza los tiempos de ejecución y facilita la integración en un flujo de integración continua (CI/CD). Al correr las pruebas en modo headless, Cypress ejecuta todos los scripts de prueba directamente en la línea de comandos, brindando resultados detallados que incluyen estadísticas y registros de errores, lo que asegura una verificación precisa del funcionamiento de la aplicación. [ver Video](https://drive.google.com/file/d/1treTSoUKNSvD1tuVsUgKA3bv0-OBJD5P/view?usp=drive_link)
 
 |#| Funcionalidad | Escenario | Kraken | Cypress |
 |--------|--------|--------|---------|-------------|
