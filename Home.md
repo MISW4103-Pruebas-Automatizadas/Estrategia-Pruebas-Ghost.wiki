@@ -26,9 +26,9 @@ Las pruebas de este proyecto fueron ejecutadas en consola utilizando el modo hea
 |20| Cambio Metadata|  Cambio Exitoso | | [video](https://drive.google.com/file/d/1O2nVf1v7YGLrSqIuqOq5bZguuGcBu-A-/view?usp=drive_link)|
 |21| Cambio X Card|  Cambio Exitoso | | [video](https://drive.google.com/file/d/11zRu1maRH6b8yKb809pqZnhTF7vuVojH/view?usp=drive_link)|
 |22| Cambio Facebook Card| Cambio Exitoso | | [video](https://drive.google.com/file/d/15cvQeoUKcuKGN2CzPxFSK6ZM7vLXyjBr/view?usp=drive_link)|
+|--------|--------|--------|---------|-------------|
 
-
-##Comparativa
+## Comparativa
 
 En esta entrega presentamos una comparación detallada entre Cypress y Kraken, dos herramientas de pruebas end-to-end, destacando sus principales ventajas y desventajas en distintos contextos de uso. La instalación de Cypress es sencilla y requiere pocos pasos, lo que permite comenzar a escribir pruebas casi de inmediato. Además, Cypress emplea una notación similar a jQuery para manipular el DOM, facilitando su uso a quienes ya tienen experiencia en JavaScript. Con comandos intuitivos como .get() o .contains(), es posible interactuar rápidamente con los elementos de la página, lo cual agiliza el desarrollo y la ejecución de las pruebas. Otra ventaja destacable es su capacidad de inspeccionar cada paso en la ejecución de las pruebas, brindando una forma eficiente de depurar y verificar el comportamiento de la aplicación.
 
