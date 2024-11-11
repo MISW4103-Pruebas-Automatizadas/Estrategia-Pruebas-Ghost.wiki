@@ -40,8 +40,8 @@ Kraken, por otro lado, es una herramienta diseñada para escenarios de pruebas m
 |-|---------------|--------|---------|
 |1|Complejidad de instalación (1-5)|5|3|
 |2|Tecnología|Orientado a comportamiento (Behavioral)|Orientado al DOM (Component)|
-|3||Los Tests se escriben describiendo etapas de un escenario, soportados por funcionalidades escritas en JS|Los Tests se escriban emplendo un subconjunto de instrucciones en código javascript|
-|4|Robustez|Herramienta más robusta para la creación de pruebas muy elaboradas para diferentes plataformas y dispositivos|Herramienta más versatil y fácl de implentar orientada específicamente para renderizadores HTML es decir para navegadores en diferentes dispocisiones de configuración|
+|||Los Tests se escriben describiendo etapas de un escenario, soportados por funcionalidades escritas en JS|Los Tests se escriban emplendo un subconjunto de instrucciones en código javascript|
+|3|Robustez|Herramienta más robusta para la creación de pruebas muy elaboradas para diferentes plataformas y dispositivos|Herramienta más versatil y fácl de implentar orientada específicamente para renderizadores HTML es decir para navegadores en diferentes dispocisiones de configuración|
 
 
 En conclusión, Cypress resulta una excelente opción para pruebas rápidas y eficientes en aplicaciones web, ya que su facilidad de uso y rápida integración lo hacen una herramienta accesible y ágil. En cambio, Kraken es una herramienta poderosa y flexible que se adapta bien a proyectos complejos en los que se necesite compatibilidad multiplataforma y multilingüe, aunque su configuración puede resultar desafiante y requiere de más esfuerzo. La elección entre Cypress y Kraken depende, en última instancia, de las necesidades específicas del proyecto y de los recursos disponibles para el equipo de pruebas.
