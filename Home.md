@@ -30,7 +30,14 @@ Las pruebas de este proyecto fueron ejecutadas en consola utilizando el modo hea
 
 ## Comparativa
 
-En esta entrega presentamos una comparación detallada entre Cypress y Kraken, dos herramientas de pruebas end-to-end, destacando sus principales ventajas y desventajas en distintos contextos de uso. La instalación de Cypress es sencilla y requiere pocos pasos, lo que permite comenzar a escribir pruebas casi de inmediato. Además, Cypress emplea una notación similar a jQuery para manipular el DOM, facilitando su uso a quienes ya tienen experiencia en JavaScript. Con comandos intuitivos como .get() o .contains(), es posible interactuar rápidamente con los elementos de la página, lo cual agiliza el desarrollo y la ejecución de las pruebas. Otra ventaja destacable es su capacidad de inspeccionar cada paso en la ejecución de las pruebas, brindando una forma eficiente de depurar y verificar el comportamiento de la aplicación.
+En esta entrega presentamos una comparación detallada entre Cypress y Kraken, dos herramientas de pruebas end-to-end, destacando sus principales ventajas y desventajas en distintos contextos de uso. 
+
+|#| Funcionalidad | Kraken | Cypress |
+|-|---------------|--------|---------|
+|1|Nivel de instalación|Compleja|Fácil|
+|2|Tecnología|Orientado a comportamiento|Orientado al DOM|
+|3||Los Tests se escriben describiendo etapas de un escenario, soportados por funcionalidades escritas en JS|Los Tests se escriban emplendo un subconjunto de instrucciones en código javascript|
+La instalación de Cypress es sencilla y requiere pocos pasos, lo que permite comenzar a escribir pruebas casi de inmediato. Además, Cypress emplea una notación similar a jQuery para manipular el DOM, facilitando su uso a quienes ya tienen experiencia en JavaScript. Con comandos intuitivos como .get() o .contains(), es posible interactuar rápidamente con los elementos de la página, lo cual agiliza el desarrollo y la ejecución de las pruebas. Otra ventaja destacable es su capacidad de inspeccionar cada paso en la ejecución de las pruebas, brindando una forma eficiente de depurar y verificar el comportamiento de la aplicación.
 
 Kraken, por otro lado, es una herramienta diseñada para escenarios de pruebas más complejos, siendo especialmente útil en aplicaciones que requieren ejecución en diferentes plataformas y múltiples idiomas. Esta herramienta permite configurar pruebas específicas para cada plataforma, lo que le da flexibilidad en entornos multiplataforma y multilingües. Sin embargo, Kraken tiene una instalación mucho más pesada y compleja en comparación con Cypress. Esta configuración requiere varios pasos adicionales y más recursos de infraestructura, lo cual incrementa la complejidad para los equipos de QA. Aunque esto puede ser un desafío, Kraken es ideal para proyectos que necesitan una personalización avanzada en sus pruebas y una cobertura en diferentes dispositivos.
 
